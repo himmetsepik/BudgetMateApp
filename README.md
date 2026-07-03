@@ -6,7 +6,7 @@ This project was created as a beginner-friendly C# desktop application to practi
 
 ## 📸 Screenshot
 
-![BudgetMateApp Screenshot](screenshots/0001.png)
+![BudgetMateApp Screenshot](screenshot/0001.png)
 
 ## ✨ Features
 
@@ -32,7 +32,7 @@ This project was created as a beginner-friendly C# desktop application to practi
 ```text
 BudgetMateApp/
 │
-├── screenshots/
+├── screenshot/
 │   └── 0001.png
 │
 ├── BudgetMateApp.csproj
