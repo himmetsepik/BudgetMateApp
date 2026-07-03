@@ -1,0 +1,22 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio / VS Code files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Rider / JetBrains
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# App data
+transactions.txt
+
+# Logs
+*.log
